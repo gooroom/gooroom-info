@@ -2,8 +2,8 @@ Source: gooroom-info
 Section: admin
 Priority: optional
 Maintainer: gooroom <gooroom@gooroom.kr>
-Build-Depends: debhelper (>= 5)
-Standards-Version: 3.7.2
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
 
 Package: gooroom-info
 Architecture: all
