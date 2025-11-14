@@ -1,3 +1,9 @@
+gooroom-info (5.0.0+grm5u1) unstable; urgency=medium
+
+  * Initial release for Gooroom 5.0 (Debian Trixie)
+
+ -- Jongkyung Woo <jkwoo@gooroom.kr>  Fri, 14 Nov 2025 19:28:07 +0900
+
 gooroom-info (4.4.0+grm4u1) unstable; urgency=medium
 
   [ jongkyung.woo ]
