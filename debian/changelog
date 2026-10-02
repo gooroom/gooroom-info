@@ -1,3 +1,10 @@
+gooroom-info (4.6.0+grm4u1) unstable; urgency=medium
+
+  * [#1353] Report the OS release as Gooroom 4.6 (os-release info,
+    lsb-release and the boot menu title).
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Fri, 02 Oct 2026 21:51:51 +0900
+
 gooroom-info (4.5.0+grm4u1) unstable; urgency=medium
 
   [ mings ]
